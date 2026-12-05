@@ -1,5 +1,5 @@
 export const PROGRESS_EXAMPLES = {
-  hero: `import { Progress, ProgressLabel, ProgressValue } from "@kura-kit/ui/progress";
+  hero: `import { Progress, ProgressLabel, ProgressValue } from "@kurakit/ui/progress";
 
 export function ProgressDemo() {
   return (
@@ -9,9 +9,9 @@ export function ProgressDemo() {
     </Progress>
   );
 }`,
-  importCode: `import { Progress, ProgressLabel, ProgressValue } from "@kura-kit/ui/progress";`,
+  importCode: `import { Progress, ProgressLabel, ProgressValue } from "@kurakit/ui/progress";`,
   usageCode: `<Progress value={60} />`,
-  sizes: `import { Progress } from "@kura-kit/ui/progress";
+  sizes: `import { Progress } from "@kurakit/ui/progress";
 
 export function ProgressSizes() {
   return (
@@ -23,7 +23,7 @@ export function ProgressSizes() {
     </div>
   );
 }`,
-  linear: `import { Progress, ProgressLabel } from "@kura-kit/ui/progress";
+  linear: `import { Progress, ProgressLabel } from "@kurakit/ui/progress";
 
 export function ProgressIndeterminateLinear() {
   return (
@@ -32,8 +32,8 @@ export function ProgressIndeterminateLinear() {
     </Progress>
   );
 }`,
-  trickle: `import { Button } from "@kura-kit/ui/button";
-import { Progress, ProgressLabel } from "@kura-kit/ui/progress";
+  trickle: `import { Button } from "@kurakit/ui/button";
+import { Progress, ProgressLabel } from "@kurakit/ui/progress";
 import { useState } from "react";
 
 export function ProgressIndeterminateTrickle() {

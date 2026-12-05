@@ -1,5 +1,5 @@
 export const EMPTY_EXAMPLES = {
-  hero: `import { Button } from "@kura-kit/ui/button";
+  hero: `import { Button } from "@kurakit/ui/button";
 import {
   Empty,
   EmptyContent,
@@ -7,7 +7,7 @@ import {
   EmptyHeader,
   EmptyMedia,
   EmptyTitle,
-} from "@kura-kit/ui/empty";
+} from "@kurakit/ui/empty";
 
 export function EmptyDemo() {
   return (
@@ -40,7 +40,7 @@ export function EmptyDemo() {
   EmptyHeader,
   EmptyMedia,
   EmptyTitle,
-} from "@kura-kit/ui/empty";`,
+} from "@kurakit/ui/empty";`,
   usageCode: `<Empty>
   <EmptyHeader>
     <EmptyMedia variant="icon">
@@ -53,7 +53,7 @@ export function EmptyDemo() {
     <Button size="sm">Reset Filters</Button>
   </EmptyContent>
 </Empty>`,
-  outline: `import { Button } from "@kura-kit/ui/button";
+  outline: `import { Button } from "@kurakit/ui/button";
 import {
   Empty,
   EmptyContent,
@@ -61,7 +61,7 @@ import {
   EmptyHeader,
   EmptyMedia,
   EmptyTitle,
-} from "@kura-kit/ui/empty";
+} from "@kurakit/ui/empty";
 
 export function EmptyOutline() {
   return (
@@ -86,15 +86,15 @@ export function EmptyOutline() {
     </Empty>
   );
 }`,
-  withInput: `import { Button } from "@kura-kit/ui/button";
+  withInput: `import { Button } from "@kurakit/ui/button";
 import {
   Empty,
   EmptyContent,
   EmptyDescription,
   EmptyHeader,
   EmptyTitle,
-} from "@kura-kit/ui/empty";
-import { Input } from "@kura-kit/ui/input";
+} from "@kurakit/ui/empty";
+import { Input } from "@kurakit/ui/input";
 
 export function EmptyWithInput() {
   return (
@@ -115,14 +115,14 @@ export function EmptyWithInput() {
   );
 }`,
   notFound: `import Link from "next/link";
-import { Button } from "@kura-kit/ui/button";
+import { Button } from "@kurakit/ui/button";
 import {
   Empty,
   EmptyContent,
   EmptyDescription,
   EmptyHeader,
   EmptyTitle,
-} from "@kura-kit/ui/empty";
+} from "@kurakit/ui/empty";
 
 export function EmptyNotFound() {
   return (

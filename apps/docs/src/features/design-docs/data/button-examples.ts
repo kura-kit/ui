@@ -1,5 +1,5 @@
 export const BUTTON_EXAMPLES = {
-  hero: `import { Button } from "@kura-kit/ui/button";
+  hero: `import { Button } from "@kurakit/ui/button";
 
 export function ButtonDemo() {
   return (
@@ -14,9 +14,9 @@ export function ButtonDemo() {
     </div>
   );
 }`,
-  importCode: `import { Button } from "@kura-kit/ui/button";`,
+  importCode: `import { Button } from "@kurakit/ui/button";`,
   usageCode: `<Button variant="outline">Button</Button>`,
-  variants: `import { Button } from "@kura-kit/ui/button";
+  variants: `import { Button } from "@kurakit/ui/button";
 
 export function ButtonVariants() {
   return (
@@ -31,7 +31,7 @@ export function ButtonVariants() {
     </div>
   );
 }`,
-  size: `import { Button } from "@kura-kit/ui/button";
+  size: `import { Button } from "@kurakit/ui/button";
 
 export function ButtonSizes() {
   return (
@@ -63,7 +63,7 @@ export function ButtonSizes() {
     </div>
   );
 }`,
-  icon: `import { Button } from "@kura-kit/ui/button";
+  icon: `import { Button } from "@kurakit/ui/button";
 
 export function ButtonIcon() {
   return (
@@ -89,7 +89,7 @@ export function ButtonIcon() {
     </div>
   );
 }`,
-  withIcon: `import { Button } from "@kura-kit/ui/button";
+  withIcon: `import { Button } from "@kurakit/ui/button";
 
 export function ButtonWithIcon() {
   return (
@@ -113,7 +113,7 @@ export function ButtonWithIcon() {
     </div>
   );
 }`,
-  rounded: `import { Button } from "@kura-kit/ui/button";
+  rounded: `import { Button } from "@kurakit/ui/button";
 
 export function ButtonRounded() {
   return (
@@ -131,7 +131,7 @@ export function ButtonRounded() {
     </div>
   );
 }`,
-  states: `import { Button } from "@kura-kit/ui/button";
+  states: `import { Button } from "@kurakit/ui/button";
 
 export function ButtonStates() {
   return (
@@ -148,7 +148,7 @@ export function ButtonStates() {
   );
 }`,
   asLink: `import Link from "next/link";
-import { Button } from "@kura-kit/ui/button";
+import { Button } from "@kurakit/ui/button";
 
 export function ButtonAsLink() {
   return (

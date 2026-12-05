@@ -11,8 +11,8 @@ import {
 } from "@/features/design-docs/data/item-api";
 import { ITEM_EXAMPLES } from "@/features/design-docs/data/item-examples";
 import type { ComponentSourceFile } from "@/features/design-docs/utils/read-component-source";
-import { Badge } from "@kura-kit/ui/badge";
-import { Button } from "@kura-kit/ui/button";
+import { Badge } from "@kurakit/ui/badge";
+import { Button } from "@kurakit/ui/button";
 import {
   Item,
   ItemActions,
@@ -24,7 +24,7 @@ import {
   ItemMedia,
   ItemSeparator,
   ItemTitle,
-} from "@kura-kit/ui/item";
+} from "@kurakit/ui/item";
 
 const DEMO_ITEMS = [
   { id: "notifications", name: "Notifications", desc: "Manage email and in-app alert frequency" },
@@ -83,7 +83,7 @@ export function ItemDocsContent({
         />
       </DocSection>
 
-      <DocSection id="usage" title="Usage" tag="@kura-kit/ui/item">
+      <DocSection id="usage" title="Usage" tag="@kurakit/ui/item">
         <div className="flex flex-col gap-4">
           <CodeBlock code={ITEM_EXAMPLES.importCode} language="tsx" />
           <CodeBlock code={ITEM_EXAMPLES.usageCode} language="tsx" />

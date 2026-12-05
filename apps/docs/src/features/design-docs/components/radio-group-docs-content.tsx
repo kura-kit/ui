@@ -14,9 +14,9 @@ import {
   FieldLegend,
   FieldSet,
   FieldTitle,
-} from "@kura-kit/ui/field";
-import { Label } from "@kura-kit/ui/label";
-import { RadioGroup, RadioGroupItem } from "@kura-kit/ui/radio-group";
+} from "@kurakit/ui/field";
+import { Label } from "@kurakit/ui/label";
+import { RadioGroup, RadioGroupItem } from "@kurakit/ui/radio-group";
 
 const RADIO_GROUP_API_ROWS: readonly ApiRow[] = [
   {
@@ -115,7 +115,7 @@ export function RadioGroupDocsContent({
         />
       </DocSection>
 
-      <DocSection id="usage" title="Usage" tag="@kura-kit/ui/radio-group">
+      <DocSection id="usage" title="Usage" tag="@kurakit/ui/radio-group">
         <div className="flex flex-col gap-4">
           <CodeBlock code={RADIO_GROUP_EXAMPLES.importCode} language="tsx" />
           <CodeBlock code={RADIO_GROUP_EXAMPLES.usageCode} language="tsx" />

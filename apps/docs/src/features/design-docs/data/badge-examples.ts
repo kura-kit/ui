@@ -1,5 +1,5 @@
 export const BADGE_EXAMPLES = {
-  hero: `import { Badge } from "@kura-kit/ui/badge";
+  hero: `import { Badge } from "@kurakit/ui/badge";
 
 export function BadgeDemo() {
   return (
@@ -11,9 +11,9 @@ export function BadgeDemo() {
     </div>
   );
 }`,
-  importCode: `import { Badge } from "@kura-kit/ui/badge";`,
+  importCode: `import { Badge } from "@kurakit/ui/badge";`,
   usageCode: `<Badge variant="outline">v1.0.0</Badge>`,
-  variants: `import { Badge } from "@kura-kit/ui/badge";
+  variants: `import { Badge } from "@kurakit/ui/badge";
 
 export function BadgeVariants() {
   return (
@@ -27,7 +27,7 @@ export function BadgeVariants() {
     </div>
   );
 }`,
-  semantic: `import { Badge } from "@kura-kit/ui/badge";
+  semantic: `import { Badge } from "@kurakit/ui/badge";
 
 export function BadgeSemantic() {
   return (
@@ -39,7 +39,7 @@ export function BadgeSemantic() {
     </div>
   );
 }`,
-  withIcon: `import { Badge } from "@kura-kit/ui/badge";
+  withIcon: `import { Badge } from "@kurakit/ui/badge";
 
 export function BadgeWithIcon() {
   return (
@@ -63,7 +63,7 @@ export function BadgeWithIcon() {
     </div>
   );
 }`,
-  counter: `import { Badge } from "@kura-kit/ui/badge";
+  counter: `import { Badge } from "@kurakit/ui/badge";
 
 export function BadgeCounter() {
   return (
@@ -79,7 +79,7 @@ export function BadgeCounter() {
   );
 }`,
   asLink: `import Link from "next/link";
-import { Badge } from "@kura-kit/ui/badge";
+import { Badge } from "@kurakit/ui/badge";
 
 export function BadgeAsLink() {
   return (

@@ -2,7 +2,7 @@
 
 import { useState, type ReactNode } from "react";
 import { CodeBlock } from "@/features/design-docs/components/code-block";
-import { cn } from "@kura-kit/ui/cn";
+import { cn } from "@kurakit/ui/cn";
 
 export interface PreviewStageProps {
   children: ReactNode;

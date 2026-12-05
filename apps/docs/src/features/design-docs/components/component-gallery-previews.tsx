@@ -1,16 +1,16 @@
 "use client";
 
-import { Alert, AlertDescription, AlertTitle } from "@kura-kit/ui/alert";
+import { Alert, AlertDescription, AlertTitle } from "@kurakit/ui/alert";
 import {
   Avatar,
   AvatarBadge,
   AvatarFallback,
   AvatarGroup,
   AvatarGroupCount,
-} from "@kura-kit/ui/avatar";
-import { Badge } from "@kura-kit/ui/badge";
-import { Button } from "@kura-kit/ui/button";
-import { Checkbox } from "@kura-kit/ui/checkbox";
+} from "@kurakit/ui/avatar";
+import { Badge } from "@kurakit/ui/badge";
+import { Button } from "@kurakit/ui/button";
+import { Checkbox } from "@kurakit/ui/checkbox";
 import {
   Combobox,
   ComboboxContent,
@@ -18,7 +18,7 @@ import {
   ComboboxInput,
   ComboboxItem,
   ComboboxList,
-} from "@kura-kit/ui/combobox";
+} from "@kurakit/ui/combobox";
 import {
   Dialog,
   DialogClose,
@@ -28,7 +28,7 @@ import {
   DialogHeader,
   DialogTitle,
   DialogTrigger,
-} from "@kura-kit/ui/dialog";
+} from "@kurakit/ui/dialog";
 import {
   Drawer,
   DrawerClose,
@@ -38,37 +38,37 @@ import {
   DrawerHeader,
   DrawerTitle,
   DrawerTrigger,
-} from "@kura-kit/ui/drawer";
+} from "@kurakit/ui/drawer";
 import {
   Empty,
   EmptyHeader,
   EmptyMedia,
   EmptyTitle,
-} from "@kura-kit/ui/empty";
-import { Field, FieldLabel } from "@kura-kit/ui/field";
-import { Input } from "@kura-kit/ui/input";
+} from "@kurakit/ui/empty";
+import { Field, FieldLabel } from "@kurakit/ui/field";
+import { Input } from "@kurakit/ui/input";
 import {
   Item,
   ItemContent,
   ItemDescription,
   ItemMedia,
   ItemTitle,
-} from "@kura-kit/ui/item";
-import { Label } from "@kura-kit/ui/label";
-import { OTPField, OTPFieldGroup, OTPFieldSlot } from "@kura-kit/ui/otp-field";
-import { Progress, ProgressLabel, ProgressValue } from "@kura-kit/ui/progress";
-import { RadioGroup, RadioGroupItem } from "@kura-kit/ui/radio-group";
+} from "@kurakit/ui/item";
+import { Label } from "@kurakit/ui/label";
+import { OTPField, OTPFieldGroup, OTPFieldSlot } from "@kurakit/ui/otp-field";
+import { Progress, ProgressLabel, ProgressValue } from "@kurakit/ui/progress";
+import { RadioGroup, RadioGroupItem } from "@kurakit/ui/radio-group";
 import {
   Select,
   SelectContent,
   SelectItem,
   SelectTrigger,
   SelectValue,
-} from "@kura-kit/ui/select";
-import { Skeleton } from "@kura-kit/ui/skeleton";
-import { Spinner } from "@kura-kit/ui/spinner";
-import { Switch } from "@kura-kit/ui/switch";
-import { toast } from "@kura-kit/ui/toast";
+} from "@kurakit/ui/select";
+import { Skeleton } from "@kurakit/ui/skeleton";
+import { Spinner } from "@kurakit/ui/spinner";
+import { Switch } from "@kurakit/ui/switch";
+import { toast } from "@kurakit/ui/toast";
 import type { ReactNode } from "react";
 
 export interface ComponentOverviewItem {

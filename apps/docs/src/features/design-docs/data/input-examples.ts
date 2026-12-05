@@ -1,12 +1,12 @@
 export const INPUT_EXAMPLES = {
-  hero: `import { Input } from "@kura-kit/ui/input";
+  hero: `import { Input } from "@kurakit/ui/input";
 
 export function InputDemo() {
   return <Input type="email" placeholder="name@example.com" className="max-w-xs" />;
 }`,
-  importCode: `import { Input } from "@kura-kit/ui/input";`,
+  importCode: `import { Input } from "@kurakit/ui/input";`,
   usageCode: `<Input type="url" placeholder="https://example.com" />`,
-  sizes: `import { Input } from "@kura-kit/ui/input";
+  sizes: `import { Input } from "@kurakit/ui/input";
 
 export function InputSizes() {
   return (
@@ -22,7 +22,7 @@ export function InputSizes() {
   InputGroupAddon,
   InputGroupInput,
   InputGroupText,
-} from "@kura-kit/ui/input-group";
+} from "@kurakit/ui/input-group";
 
 export function InputWithPrefix() {
   return (
@@ -42,8 +42,8 @@ export function InputWithPrefix() {
     </div>
   );
 }`,
-  withLabel: `import { Input } from "@kura-kit/ui/input";
-import { Label } from "@kura-kit/ui/label";
+  withLabel: `import { Input } from "@kurakit/ui/input";
+import { Label } from "@kurakit/ui/label";
 
 export function InputWithLabel() {
   return (
@@ -60,7 +60,7 @@ export function InputWithLabel() {
     </div>
   );
 }`,
-  states: `import { Input } from "@kura-kit/ui/input";
+  states: `import { Input } from "@kurakit/ui/input";
 
 export function InputStates() {
   return (
@@ -80,8 +80,8 @@ export function InputStates() {
     </div>
   );
 }`,
-  withButton: `import { Button } from "@kura-kit/ui/button";
-import { Input } from "@kura-kit/ui/input";
+  withButton: `import { Button } from "@kurakit/ui/button";
+import { Input } from "@kurakit/ui/input";
 
 export function InputWithButton() {
   return (
@@ -91,8 +91,8 @@ export function InputWithButton() {
     </div>
   );
 }`,
-  file: `import { Input } from "@kura-kit/ui/input";
-import { Label } from "@kura-kit/ui/label";
+  file: `import { Input } from "@kurakit/ui/input";
+import { Label } from "@kurakit/ui/label";
 
 export function InputFile() {
   return (

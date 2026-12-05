@@ -21,7 +21,7 @@ const PRINCIPLES = [
   },
   {
     title: "Dual Integration Modes",
-    body: "Import on demand via `@kura-kit/ui/*` subpaths, or copy component source directly into your repository for deep customization.",
+    body: "Import on demand via `@kurakit/ui/*` subpaths, or copy component source directly into your repository for deep customization.",
   },
 ] as const;
 
@@ -37,7 +37,7 @@ export function IntroContent() {
       <DocSection
         id="principles"
         title="Architecture & Design Principles"
-        description="KuraKit (`@kura-kit/ui`) decouples accessible state machines from the optical visual layer, with zero runtime animation script dependencies—all state transitions are driven by native CSS."
+        description="KuraKit (`@kurakit/ui`) decouples accessible state machines from the optical visual layer, with zero runtime animation script dependencies—all state transitions are driven by native CSS."
       >
         <div className="grid gap-4 sm:grid-cols-2">
           {PRINCIPLES.map((item) => (

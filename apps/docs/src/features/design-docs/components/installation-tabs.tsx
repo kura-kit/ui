@@ -5,7 +5,7 @@ import { useState } from "react";
 import { CodeBlock } from "@/features/design-docs/components/code-block";
 import { DocText } from "@/features/design-docs/components/doc-text";
 import type { ComponentSourceFile } from "@/features/design-docs/utils/read-component-source";
-import { cn } from "@kura-kit/ui/cn";
+import { cn } from "@kurakit/ui/cn";
 
 export interface InstallationTabsProps {
   /** External runtime dependencies required when copying source manually; defaults to "@base-ui/react tailwind-merge" */
@@ -55,9 +55,9 @@ export function InstallationTabs({
 
       {tab === "package" ? (
         <div className="flex flex-col gap-2.5">
-          <CodeBlock code="pnpm add @kura-kit/ui" language="bash" />
+          <CodeBlock code="pnpm add @kurakit/ui" language="bash" />
           <p className="text-xs leading-relaxed text-muted-foreground">
-            <DocText text="For first-time setup, make sure `@kura-kit/ui/styles.css` is imported in your global stylesheet. See the" />{" "}
+            <DocText text="For first-time setup, make sure `@kurakit/ui/styles.css` is imported in your global stylesheet. See the" />{" "}
             <Link
               href="/usage"
               className="font-medium text-foreground underline underline-offset-4 hover:text-accent-text"

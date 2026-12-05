@@ -7,9 +7,9 @@ import {
   COLOR_TOKEN_GROUPS,
   type ColorTokenMeta,
 } from "@/features/design-docs/data/color-tokens";
-import { Button } from "@kura-kit/ui/button";
-import { cn } from "@kura-kit/ui/cn";
-import { toast } from "@kura-kit/ui/toast";
+import { Button } from "@kurakit/ui/button";
+import { cn } from "@kurakit/ui/cn";
+import { toast } from "@kurakit/ui/toast";
 
 const ALL_TOKENS = COLOR_TOKEN_GROUPS.flatMap((group) =>
   group.tokens.map((item) => item.token),

@@ -1,5 +1,5 @@
 export const ITEM_EXAMPLES = {
-  hero: `import { Button } from "@kura-kit/ui/button";
+  hero: `import { Button } from "@kurakit/ui/button";
 import {
   Item,
   ItemActions,
@@ -7,7 +7,7 @@ import {
   ItemDescription,
   ItemMedia,
   ItemTitle,
-} from "@kura-kit/ui/item";
+} from "@kurakit/ui/item";
 
 export function ItemDemo() {
   return (
@@ -58,7 +58,7 @@ export function ItemDemo() {
   ItemMedia,
   ItemSeparator,
   ItemTitle,
-} from "@kura-kit/ui/item";`,
+} from "@kurakit/ui/item";`,
   usageCode: `<Item variant="outline">
   <ItemMedia variant="icon">
     <span data-icon="" className="icon-[material-symbols--tune-rounded] size-4" aria-hidden="true" />
@@ -131,7 +131,7 @@ export function ItemDemo() {
   </Item>
 </div>`,
   group: `import { Fragment } from "react";
-import { Button } from "@kura-kit/ui/button";
+import { Button } from "@kurakit/ui/button";
 import {
   Item,
   ItemActions,
@@ -141,7 +141,7 @@ import {
   ItemMedia,
   ItemSeparator,
   ItemTitle,
-} from "@kura-kit/ui/item";
+} from "@kurakit/ui/item";
 
 const ITEMS = [
   { id: "notifications", name: "Notifications", desc: "Manage email and in-app alert frequency" },
@@ -195,7 +195,7 @@ import {
   ItemContent,
   ItemDescription,
   ItemTitle,
-} from "@kura-kit/ui/item";
+} from "@kurakit/ui/item";
 
 export function ItemLinkDemo() {
   return (

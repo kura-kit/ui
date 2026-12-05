@@ -1,5 +1,5 @@
 export const DIALOG_EXAMPLES = {
-  hero: `import { Button } from "@kura-kit/ui/button";
+  hero: `import { Button } from "@kurakit/ui/button";
 import {
   Dialog,
   DialogClose,
@@ -9,9 +9,9 @@ import {
   DialogHeader,
   DialogTitle,
   DialogTrigger,
-} from "@kura-kit/ui/dialog";
-import { Field, FieldGroup, FieldLabel } from "@kura-kit/ui/field";
-import { Input } from "@kura-kit/ui/input";
+} from "@kurakit/ui/dialog";
+import { Field, FieldGroup, FieldLabel } from "@kurakit/ui/field";
+import { Input } from "@kurakit/ui/input";
 
 export function DialogDemo() {
   return (
@@ -55,7 +55,7 @@ export function DialogDemo() {
   DialogHeader,
   DialogTitle,
   DialogTrigger,
-} from "@kura-kit/ui/dialog";`,
+} from "@kurakit/ui/dialog";`,
   usageCode: `<Dialog>
   <DialogTrigger render={<Button variant="outline" />}>Open Dialog</DialogTrigger>
   <DialogContent>

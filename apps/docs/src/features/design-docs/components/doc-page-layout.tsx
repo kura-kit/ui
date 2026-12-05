@@ -3,8 +3,8 @@ import type { ReactNode } from "react";
 import { DocText } from "@/features/design-docs/components/doc-text";
 import { DocToc, type TocItem } from "@/features/design-docs/components/doc-toc";
 import { getAdjacentNavItems } from "@/features/design-docs/data/nav";
-import { badgeVariants } from "@kura-kit/ui/badge";
-import { buttonVariants } from "@kura-kit/ui/button";
+import { badgeVariants } from "@kurakit/ui/badge";
+import { buttonVariants } from "@kurakit/ui/button";
 
 export interface DocHeaderLink {
   label: string;

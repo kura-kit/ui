@@ -1,6 +1,6 @@
 export const SWITCH_EXAMPLES = {
-  hero: `import { Label } from "@kura-kit/ui/label";
-import { Switch } from "@kura-kit/ui/switch";
+  hero: `import { Label } from "@kurakit/ui/label";
+import { Switch } from "@kurakit/ui/switch";
 
 export function SwitchDemo() {
   return (
@@ -12,10 +12,10 @@ export function SwitchDemo() {
     </div>
   );
 }`,
-  importCode: `import { Switch } from "@kura-kit/ui/switch";`,
+  importCode: `import { Switch } from "@kurakit/ui/switch";`,
   usageCode: `<Switch defaultChecked onCheckedChange={(checked) => {}} />`,
-  sizes: `import { Label } from "@kura-kit/ui/label";
-import { Switch } from "@kura-kit/ui/switch";
+  sizes: `import { Label } from "@kurakit/ui/label";
+import { Switch } from "@kurakit/ui/switch";
 
 export function SwitchSizes() {
   return (
@@ -35,8 +35,8 @@ export function SwitchSizes() {
     </div>
   );
 }`,
-  controlled: `import { Label } from "@kura-kit/ui/label";
-import { Switch } from "@kura-kit/ui/switch";
+  controlled: `import { Label } from "@kurakit/ui/label";
+import { Switch } from "@kurakit/ui/switch";
 import { useState } from "react";
 
 export function SwitchControlled() {
@@ -60,8 +60,8 @@ export function SwitchControlled() {
     </div>
   );
 }`,
-  states: `import { Label } from "@kura-kit/ui/label";
-import { Switch } from "@kura-kit/ui/switch";
+  states: `import { Label } from "@kurakit/ui/label";
+import { Switch } from "@kurakit/ui/switch";
 
 export function SwitchStates() {
   return (

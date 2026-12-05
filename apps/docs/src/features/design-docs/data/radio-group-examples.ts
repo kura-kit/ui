@@ -1,6 +1,6 @@
 export const RADIO_GROUP_EXAMPLES = {
-  hero: `import { Label } from "@kura-kit/ui/label";
-import { RadioGroup, RadioGroupItem } from "@kura-kit/ui/radio-group";
+  hero: `import { Label } from "@kurakit/ui/label";
+import { RadioGroup, RadioGroupItem } from "@kurakit/ui/radio-group";
 
 export function RadioGroupDemo() {
   return (
@@ -26,7 +26,7 @@ export function RadioGroupDemo() {
     </RadioGroup>
   );
 }`,
-  importCode: `import { RadioGroup, RadioGroupItem } from "@kura-kit/ui/radio-group";`,
+  importCode: `import { RadioGroup, RadioGroupItem } from "@kurakit/ui/radio-group";`,
   usageCode: `<RadioGroup defaultValue="option-one">
   <div className="flex items-center gap-2.5">
     <RadioGroupItem value="option-one" id="option-one" />
@@ -62,8 +62,8 @@ export function RadioGroupDemo() {
   FieldDescription,
   FieldLabel,
   FieldTitle,
-} from "@kura-kit/ui/field";
-import { RadioGroup, RadioGroupItem } from "@kura-kit/ui/radio-group";
+} from "@kurakit/ui/field";
+import { RadioGroup, RadioGroupItem } from "@kurakit/ui/radio-group";
 
 export function RadioGroupDescription() {
   return (
@@ -98,8 +98,8 @@ export function RadioGroupDescription() {
   FieldDescription,
   FieldLabel,
   FieldTitle,
-} from "@kura-kit/ui/field";
-import { RadioGroup, RadioGroupItem } from "@kura-kit/ui/radio-group";
+} from "@kurakit/ui/field";
+import { RadioGroup, RadioGroupItem } from "@kurakit/ui/radio-group";
 
 export function RadioGroupChoiceCard() {
   return (

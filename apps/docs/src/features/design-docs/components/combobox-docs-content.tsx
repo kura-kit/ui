@@ -11,7 +11,7 @@ import {
 } from "@/features/design-docs/data/combobox-api";
 import { COMBOBOX_EXAMPLES } from "@/features/design-docs/data/combobox-examples";
 import type { ComponentSourceFile } from "@/features/design-docs/utils/read-component-source";
-import { Button } from "@kura-kit/ui/button";
+import { Button } from "@kurakit/ui/button";
 import {
   Combobox,
   ComboboxChip,
@@ -28,8 +28,8 @@ import {
   ComboboxSeparator,
   ComboboxTrigger,
   ComboboxValue,
-} from "@kura-kit/ui/combobox";
-import { Field, FieldError, FieldLabel } from "@kura-kit/ui/field";
+} from "@kurakit/ui/combobox";
+import { Field, FieldError, FieldLabel } from "@kurakit/ui/field";
 
 const FRAMEWORKS = [
   "Next.js",
@@ -105,7 +105,7 @@ export function ComboboxDocsContent({
         />
       </DocSection>
 
-      <DocSection id="usage" title="Usage" tag="@kura-kit/ui/combobox">
+      <DocSection id="usage" title="Usage" tag="@kurakit/ui/combobox">
         <div className="flex flex-col gap-4">
           <CodeBlock code={COMBOBOX_EXAMPLES.importCode} language="tsx" />
           <CodeBlock code={COMBOBOX_EXAMPLES.usageCode} language="tsx" />

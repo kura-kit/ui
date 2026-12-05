@@ -9,8 +9,8 @@ import {
 } from "@/features/design-docs/data/field-api";
 import { FIELD_EXAMPLES } from "@/features/design-docs/data/field-examples";
 import type { ComponentSourceFile } from "@/features/design-docs/utils/read-component-source";
-import { Button } from "@kura-kit/ui/button";
-import { Checkbox } from "@kura-kit/ui/checkbox";
+import { Button } from "@kurakit/ui/button";
+import { Checkbox } from "@kurakit/ui/checkbox";
 import {
   Field,
   FieldContent,
@@ -22,16 +22,16 @@ import {
   FieldSeparator,
   FieldSet,
   FieldTitle,
-} from "@kura-kit/ui/field";
-import { Input } from "@kura-kit/ui/input";
+} from "@kurakit/ui/field";
+import { Input } from "@kurakit/ui/input";
 import {
   Select,
   SelectContent,
   SelectItem,
   SelectTrigger,
   SelectValue,
-} from "@kura-kit/ui/select";
-import { Switch } from "@kura-kit/ui/switch";
+} from "@kurakit/ui/select";
+import { Switch } from "@kurakit/ui/switch";
 
 const DEPARTMENT_ITEMS = {
   engineering: "Engineering",
@@ -102,7 +102,7 @@ export function FieldDocsContent({
         />
       </DocSection>
 
-      <DocSection id="usage" title="Usage" tag="@kura-kit/ui/field">
+      <DocSection id="usage" title="Usage" tag="@kurakit/ui/field">
         <div className="flex flex-col gap-4">
           <CodeBlock code={FIELD_EXAMPLES.importCode} language="tsx" />
           <CodeBlock code={FIELD_EXAMPLES.usageCode} language="tsx" />

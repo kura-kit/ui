@@ -11,13 +11,13 @@ import {
 } from "@/features/design-docs/data/otp-field-api";
 import { OTP_FIELD_EXAMPLES } from "@/features/design-docs/data/otp-field-examples";
 import type { ComponentSourceFile } from "@/features/design-docs/utils/read-component-source";
-import { Field, FieldError, FieldLabel } from "@kura-kit/ui/field";
+import { Field, FieldError, FieldLabel } from "@kurakit/ui/field";
 import {
   OTPField,
   OTPFieldGroup,
   OTPFieldSeparator,
   OTPFieldSlot,
-} from "@kura-kit/ui/otp-field";
+} from "@kurakit/ui/otp-field";
 import { useState } from "react";
 
 function HeroOTPFieldDemo() {
@@ -63,7 +63,7 @@ export function OTPFieldDocsContent({
         />
       </DocSection>
 
-      <DocSection id="usage" title="Usage" tag="@kura-kit/ui/otp-field">
+      <DocSection id="usage" title="Usage" tag="@kurakit/ui/otp-field">
         <div className="flex flex-col gap-4">
           <CodeBlock code={OTP_FIELD_EXAMPLES.importCode} language="tsx" />
           <CodeBlock code={OTP_FIELD_EXAMPLES.usageCode} language="tsx" />

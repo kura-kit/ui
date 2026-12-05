@@ -1,7 +1,7 @@
 "use client";
 
-import { Label } from "@kura-kit/ui/label";
-import { Switch } from "@kura-kit/ui/switch";
+import { Label } from "@kurakit/ui/label";
+import { Switch } from "@kurakit/ui/switch";
 import { useState } from "react";
 import { ApiTable, type ApiRow } from "@/features/design-docs/components/api-table";
 import { CodeBlock } from "@/features/design-docs/components/code-block";
@@ -100,7 +100,7 @@ export function SwitchDocsContent({
         <InstallationTabs sources={sources} />
       </DocSection>
 
-      <DocSection id="usage" title="Usage" tag="@kura-kit/ui/switch">
+      <DocSection id="usage" title="Usage" tag="@kurakit/ui/switch">
         <div className="flex flex-col gap-4">
           <CodeBlock code={SWITCH_EXAMPLES.importCode} language="tsx" />
           <CodeBlock code={SWITCH_EXAMPLES.usageCode} language="tsx" />

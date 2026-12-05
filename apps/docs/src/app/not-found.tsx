@@ -1,5 +1,5 @@
-import { Badge } from "@kura-kit/ui/badge";
-import { Button } from "@kura-kit/ui/button";
+import { Badge } from "@kurakit/ui/badge";
+import { Button } from "@kurakit/ui/button";
 import {
   Empty,
   EmptyContent,
@@ -7,7 +7,7 @@ import {
   EmptyHeader,
   EmptyMedia,
   EmptyTitle,
-} from "@kura-kit/ui/empty";
+} from "@kurakit/ui/empty";
 import Link from "next/link";
 
 export default function UiDocsNotFound() {

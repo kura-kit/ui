@@ -10,8 +10,8 @@ import {
   AlertAction,
   AlertDescription,
   AlertTitle,
-} from "@kura-kit/ui/alert";
-import { Button } from "@kura-kit/ui/button";
+} from "@kurakit/ui/alert";
+import { Button } from "@kurakit/ui/button";
 
 const ALERT_API_ROWS: readonly ApiRow[] = [
   {
@@ -66,7 +66,7 @@ export function AlertDocsContent({
         <InstallationTabs dependencies="tailwind-merge" sources={sources} />
       </DocSection>
 
-      <DocSection id="usage" title="Usage" tag="@kura-kit/ui/alert">
+      <DocSection id="usage" title="Usage" tag="@kurakit/ui/alert">
         <div className="flex flex-col gap-4">
           <CodeBlock code={ALERT_EXAMPLES.importCode} language="tsx" />
           <CodeBlock code={ALERT_EXAMPLES.usageCode} language="tsx" />

@@ -10,7 +10,7 @@ import { PreviewStage } from "@/features/design-docs/components/preview-stage";
 import { BUTTON_API_ROWS } from "@/features/design-docs/data/button-api";
 import { BUTTON_EXAMPLES } from "@/features/design-docs/data/button-examples";
 import type { ComponentSourceFile } from "@/features/design-docs/utils/read-component-source";
-import { Button } from "@kura-kit/ui/button";
+import { Button } from "@kurakit/ui/button";
 
 export function ButtonDocsContent({
   sources,
@@ -35,7 +35,7 @@ export function ButtonDocsContent({
         <InstallationTabs sources={sources} />
       </DocSection>
 
-      <DocSection id="usage" title="Usage" tag="@kura-kit/ui/button">
+      <DocSection id="usage" title="Usage" tag="@kurakit/ui/button">
         <div className="flex flex-col gap-4">
           <CodeBlock code={BUTTON_EXAMPLES.importCode} language="tsx" />
           <CodeBlock code={BUTTON_EXAMPLES.usageCode} language="tsx" />

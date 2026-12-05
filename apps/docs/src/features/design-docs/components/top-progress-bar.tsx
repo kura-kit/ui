@@ -1,7 +1,7 @@
 "use client";
 
-import { cn } from "@kura-kit/ui/cn";
-import { Progress } from "@kura-kit/ui/progress";
+import { cn } from "@kurakit/ui/cn";
+import { Progress } from "@kurakit/ui/progress";
 import { usePathname } from "next/navigation";
 import { useEffect, useRef, useState } from "react";
 

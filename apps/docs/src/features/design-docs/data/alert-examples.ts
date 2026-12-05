@@ -1,5 +1,5 @@
 export const ALERT_EXAMPLES = {
-  hero: `import { Alert, AlertDescription, AlertTitle } from "@kura-kit/ui/alert";
+  hero: `import { Alert, AlertDescription, AlertTitle } from "@kurakit/ui/alert";
 
 export function AlertDemo() {
   return (
@@ -21,14 +21,14 @@ export function AlertDemo() {
   AlertAction,
   AlertDescription,
   AlertTitle,
-} from "@kura-kit/ui/alert";`,
+} from "@kurakit/ui/alert";`,
   usageCode: `<Alert>
   <AlertTitle>Heads up</AlertTitle>
   <AlertDescription>
     New rules take effect across the current workspace as soon as you save.
   </AlertDescription>
 </Alert>`,
-  variants: `import { Alert, AlertDescription, AlertTitle } from "@kura-kit/ui/alert";
+  variants: `import { Alert, AlertDescription, AlertTitle } from "@kurakit/ui/alert";
 
 export function AlertVariants() {
   return (
@@ -70,8 +70,8 @@ export function AlertVariants() {
   AlertAction,
   AlertDescription,
   AlertTitle,
-} from "@kura-kit/ui/alert";
-import { Button } from "@kura-kit/ui/button";
+} from "@kurakit/ui/alert";
+import { Button } from "@kurakit/ui/button";
 
 export function AlertWithAction() {
   return (
@@ -93,7 +93,7 @@ export function AlertWithAction() {
     </Alert>
   );
 }`,
-  titleOnly: `import { Alert, AlertTitle } from "@kura-kit/ui/alert";
+  titleOnly: `import { Alert, AlertTitle } from "@kurakit/ui/alert";
 
 export function AlertTitleOnly() {
   return (

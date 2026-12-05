@@ -5,7 +5,7 @@ import { InstallationTabs } from "@/features/design-docs/components/installation
 import { PreviewStage } from "@/features/design-docs/components/preview-stage";
 import { SKELETON_EXAMPLES } from "@/features/design-docs/data/skeleton-examples";
 import type { ComponentSourceFile } from "@/features/design-docs/utils/read-component-source";
-import { Skeleton } from "@kura-kit/ui/skeleton";
+import { Skeleton } from "@kurakit/ui/skeleton";
 
 const SKELETON_API_ROWS: readonly ApiRow[] = [
   {
@@ -44,7 +44,7 @@ export function SkeletonDocsContent({
         <InstallationTabs dependencies="tailwind-merge" sources={sources} />
       </DocSection>
 
-      <DocSection id="usage" title="Usage" tag="@kura-kit/ui/skeleton">
+      <DocSection id="usage" title="Usage" tag="@kurakit/ui/skeleton">
         <div className="flex flex-col gap-4">
           <CodeBlock code={SKELETON_EXAMPLES.importCode} language="tsx" />
           <CodeBlock code={SKELETON_EXAMPLES.usageCode} language="tsx" />

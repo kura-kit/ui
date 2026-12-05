@@ -4,7 +4,7 @@ const nextConfig: NextConfig = {
   output: "export",
   basePath: "/ui",
   images: { unoptimized: true },
-  transpilePackages: ["@kura-kit/ui"],
+  transpilePackages: ["@kurakit/ui"],
   turbopack: {
     rules: {
       "*.css": {

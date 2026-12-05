@@ -1,7 +1,7 @@
 "use client";
 
-import { Checkbox } from "@kura-kit/ui/checkbox";
-import { Label } from "@kura-kit/ui/label";
+import { Checkbox } from "@kurakit/ui/checkbox";
+import { Label } from "@kurakit/ui/label";
 import { useState } from "react";
 import { ApiTable, type ApiRow } from "@/features/design-docs/components/api-table";
 import { CodeBlock } from "@/features/design-docs/components/code-block";
@@ -114,7 +114,7 @@ export function CheckboxDocsContent({
         <InstallationTabs sources={sources} />
       </DocSection>
 
-      <DocSection id="usage" title="Usage" tag="@kura-kit/ui/checkbox">
+      <DocSection id="usage" title="Usage" tag="@kurakit/ui/checkbox">
         <div className="flex flex-col gap-4">
           <CodeBlock code={CHECKBOX_EXAMPLES.importCode} language="tsx" />
           <CodeBlock code={CHECKBOX_EXAMPLES.usageCode} language="tsx" />

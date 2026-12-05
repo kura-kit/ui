@@ -1,14 +1,14 @@
 "use client";
 
-import { Button } from "@kura-kit/ui/button";
-import { Input } from "@kura-kit/ui/input";
+import { Button } from "@kurakit/ui/button";
+import { Input } from "@kurakit/ui/input";
 import {
   InputGroup,
   InputGroupAddon,
   InputGroupInput,
   InputGroupText,
-} from "@kura-kit/ui/input-group";
-import { Label } from "@kura-kit/ui/label";
+} from "@kurakit/ui/input-group";
+import { Label } from "@kurakit/ui/label";
 import { ApiTable, type ApiRow } from "@/features/design-docs/components/api-table";
 import { CodeBlock } from "@/features/design-docs/components/code-block";
 import { DocSection } from "@/features/design-docs/components/doc-section";
@@ -94,7 +94,7 @@ export function InputDocsContent({
         <InstallationTabs sources={sources} />
       </DocSection>
 
-      <DocSection id="usage" title="Usage" tag="@kura-kit/ui/input">
+      <DocSection id="usage" title="Usage" tag="@kurakit/ui/input">
         <div className="flex flex-col gap-4">
           <CodeBlock code={INPUT_EXAMPLES.importCode} language="tsx" />
           <CodeBlock code={INPUT_EXAMPLES.usageCode} language="tsx" />
@@ -122,7 +122,7 @@ export function InputDocsContent({
             id="prefix"
             title="Fixed Prefix (InputGroup)"
             level={3}
-            description="Combine fixed prefixes and suffixes via `@kura-kit/ui/input-group`; configuring `stripPrefixes` automatically strips duplicate protocols when pasting a full URL."
+            description="Combine fixed prefixes and suffixes via `@kurakit/ui/input-group`; configuring `stripPrefixes` automatically strips duplicate protocols when pasting a full URL."
           >
             <PreviewStage code={INPUT_EXAMPLES.prefix}>
               <div className="flex w-full max-w-sm flex-col gap-3">
@@ -232,7 +232,7 @@ export function InputDocsContent({
           />
           <ApiTable
             title="InputGroup / InputGroupAddon / InputGroupInput"
-            description="Exported from `@kura-kit/ui/input-group` for composing inputs with prefixes, suffixes, or inline actions."
+            description="Exported from `@kurakit/ui/input-group` for composing inputs with prefixes, suffixes, or inline actions."
             rows={INPUT_GROUP_API_ROWS}
           />
         </div>

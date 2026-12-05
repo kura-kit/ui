@@ -6,7 +6,7 @@ export const SELECT_EXAMPLES = {
   SelectItem,
   SelectTrigger,
   SelectValue,
-} from "@kura-kit/ui/select";
+} from "@kurakit/ui/select";
 
 const FRAMEWORKS = {
   nextjs: "Next.js",
@@ -41,7 +41,7 @@ export function SelectDemo() {
   SelectSeparator,
   SelectTrigger,
   SelectValue,
-} from "@kura-kit/ui/select";`,
+} from "@kurakit/ui/select";`,
   usageCode: `<Select items={{ light: "Light", dark: "Dark", system: "System" }} defaultValue="system">
   <SelectTrigger className="w-44">
     <SelectValue placeholder="Select theme" />
@@ -60,7 +60,7 @@ export function SelectDemo() {
   SelectItem,
   SelectTrigger,
   SelectValue,
-} from "@kura-kit/ui/select";
+} from "@kurakit/ui/select";
 
 const DENSITY_ITEMS = {
   compact: "Compact View",
@@ -115,7 +115,7 @@ export function SelectSizes() {
   SelectSeparator,
   SelectTrigger,
   SelectValue,
-} from "@kura-kit/ui/select";
+} from "@kurakit/ui/select";
 
 const TIMEZONES = {
   shanghai: "China Standard Time (UTC+8)",
@@ -152,15 +152,15 @@ export function SelectScrollableGroups() {
     </Select>
   );
 }`,
-  alignItem: `import { Label } from "@kura-kit/ui/label";
+  alignItem: `import { Label } from "@kurakit/ui/label";
 import {
   Select,
   SelectContent,
   SelectItem,
   SelectTrigger,
   SelectValue,
-} from "@kura-kit/ui/select";
-import { Switch } from "@kura-kit/ui/switch";
+} from "@kurakit/ui/select";
+import { Switch } from "@kurakit/ui/switch";
 import { useState } from "react";
 
 const FONTS = {
@@ -199,14 +199,14 @@ export function SelectAlignItemDemo() {
     </div>
   );
 }`,
-  states: `import { Label } from "@kura-kit/ui/label";
+  states: `import { Label } from "@kurakit/ui/label";
 import {
   Select,
   SelectContent,
   SelectItem,
   SelectTrigger,
   SelectValue,
-} from "@kura-kit/ui/select";
+} from "@kurakit/ui/select";
 
 export function SelectStates() {
   return (

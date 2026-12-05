@@ -19,7 +19,7 @@ export default function DesignUsagePage() {
     <DocPageLayout
       group="Sections"
       title="Usage"
-      description="Integrate `@kura-kit/ui` style tokens and component subpaths in a Tailwind CSS v4 project, and learn about built-in accessibility media-query fallbacks and engineering constraints."
+      description="Integrate `@kurakit/ui` style tokens and component subpaths in a Tailwind CSS v4 project, and learn about built-in accessibility media-query fallbacks and engineering constraints."
       pathname="/usage"
       toc={TOC_ITEMS}
     >

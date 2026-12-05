@@ -1,6 +1,6 @@
 "use client";
 
-import { Label } from "@kura-kit/ui/label";
+import { Label } from "@kurakit/ui/label";
 import {
   Select,
   SelectContent,
@@ -10,8 +10,8 @@ import {
   SelectSeparator,
   SelectTrigger,
   SelectValue,
-} from "@kura-kit/ui/select";
-import { Switch } from "@kura-kit/ui/switch";
+} from "@kurakit/ui/select";
+import { Switch } from "@kurakit/ui/switch";
 import { useState } from "react";
 import { ApiTable } from "@/features/design-docs/components/api-table";
 import { CodeBlock } from "@/features/design-docs/components/code-block";
@@ -116,7 +116,7 @@ export function SelectDocsContent({
         <InstallationTabs sources={sources} />
       </DocSection>
 
-      <DocSection id="usage" title="Usage" tag="@kura-kit/ui/select">
+      <DocSection id="usage" title="Usage" tag="@kurakit/ui/select">
         <div className="flex flex-col gap-4">
           <CodeBlock code={SELECT_EXAMPLES.importCode} language="tsx" />
           <CodeBlock code={SELECT_EXAMPLES.usageCode} language="tsx" />

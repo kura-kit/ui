@@ -6,7 +6,7 @@ export const AVATAR_EXAMPLES = {
   AvatarGroup,
   AvatarGroupCount,
   AvatarImage,
-} from "@kura-kit/ui/avatar";
+} from "@kurakit/ui/avatar";
 
 export function AvatarDemo() {
   return (
@@ -47,7 +47,7 @@ export function AvatarDemo() {
   AvatarGroup,
   AvatarGroupCount,
   AvatarImage,
-} from "@kura-kit/ui/avatar";`,
+} from "@kurakit/ui/avatar";`,
   usageCode: `<Avatar>
   <AvatarImage src="/avatars/zhangsan.png" alt="Zhang San" />
   <AvatarFallback>ZS</AvatarFallback>

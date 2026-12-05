@@ -5,7 +5,7 @@ import {
   EmptyHeader,
   EmptyMedia,
   EmptyTitle,
-} from "@kura-kit/ui/empty";
+} from "@kurakit/ui/empty";
 
 export interface ComponentPlaceholderDocProps {
   title: string;

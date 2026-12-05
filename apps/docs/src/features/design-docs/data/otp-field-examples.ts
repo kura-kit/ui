@@ -7,7 +7,7 @@ import {
   OTPFieldGroup,
   OTPFieldSeparator,
   OTPFieldSlot,
-} from "@kura-kit/ui/otp-field";
+} from "@kurakit/ui/otp-field";
 
 export function OTPFieldDemo() {
   const [value, setValue] = useState("");
@@ -38,7 +38,7 @@ export function OTPFieldDemo() {
   OTPFieldGroup,
   OTPFieldSeparator,
   OTPFieldSlot,
-} from "@kura-kit/ui/otp-field";`,
+} from "@kurakit/ui/otp-field";`,
   usageCode: `<OTPField length={6}>
   <OTPFieldGroup>
     <OTPFieldSlot />

@@ -1,6 +1,6 @@
 "use client";
 
-import { cn } from "@kura-kit/ui/cn";
+import { cn } from "@kurakit/ui/cn";
 import { useEffect, useRef, useState } from "react";
 
 export interface TocItem {

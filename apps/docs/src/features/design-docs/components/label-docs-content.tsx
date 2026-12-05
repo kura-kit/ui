@@ -1,6 +1,6 @@
-import { Checkbox } from "@kura-kit/ui/checkbox";
-import { Input } from "@kura-kit/ui/input";
-import { Label } from "@kura-kit/ui/label";
+import { Checkbox } from "@kurakit/ui/checkbox";
+import { Input } from "@kurakit/ui/input";
+import { Label } from "@kurakit/ui/label";
 import { ApiTable, type ApiRow } from "@/features/design-docs/components/api-table";
 import { CodeBlock } from "@/features/design-docs/components/code-block";
 import { DocSection } from "@/features/design-docs/components/doc-section";
@@ -9,8 +9,8 @@ import { PreviewStage } from "@/features/design-docs/components/preview-stage";
 import type { ComponentSourceFile } from "@/features/design-docs/utils/read-component-source";
 
 const LABEL_EXAMPLES = {
-  hero: `import { Checkbox } from "@kura-kit/ui/checkbox";
-import { Label } from "@kura-kit/ui/label";
+  hero: `import { Checkbox } from "@kurakit/ui/checkbox";
+import { Label } from "@kurakit/ui/label";
 
 export function LabelDemo() {
   return (
@@ -22,10 +22,10 @@ export function LabelDemo() {
     </div>
   );
 }`,
-  importCode: `import { Label } from "@kura-kit/ui/label";`,
+  importCode: `import { Label } from "@kurakit/ui/label";`,
   usageCode: `<Label htmlFor="email">Email address</Label>`,
-  required: `import { Input } from "@kura-kit/ui/input";
-import { Label } from "@kura-kit/ui/label";
+  required: `import { Input } from "@kurakit/ui/input";
+import { Label } from "@kurakit/ui/label";
 
 export function LabelRequired() {
   return (
@@ -42,9 +42,9 @@ export function LabelRequired() {
     </div>
   );
 }`,
-  disabled: `import { Checkbox } from "@kura-kit/ui/checkbox";
-import { Input } from "@kura-kit/ui/input";
-import { Label } from "@kura-kit/ui/label";
+  disabled: `import { Checkbox } from "@kurakit/ui/checkbox";
+import { Input } from "@kurakit/ui/input";
+import { Label } from "@kurakit/ui/label";
 
 export function LabelDisabled() {
   return (
@@ -60,8 +60,8 @@ export function LabelDisabled() {
     </div>
   );
 }`,
-  inline: `import { Checkbox } from "@kura-kit/ui/checkbox";
-import { Label } from "@kura-kit/ui/label";
+  inline: `import { Checkbox } from "@kurakit/ui/checkbox";
+import { Label } from "@kurakit/ui/label";
 
 export function LabelInline() {
   return (
@@ -121,7 +121,7 @@ export function LabelDocsContent({
         <InstallationTabs dependencies="tailwind-merge" sources={sources} />
       </DocSection>
 
-      <DocSection id="usage" title="Usage" tag="@kura-kit/ui/label">
+      <DocSection id="usage" title="Usage" tag="@kurakit/ui/label">
         <div className="flex flex-col gap-4">
           <CodeBlock code={LABEL_EXAMPLES.importCode} language="tsx" />
           <CodeBlock code={LABEL_EXAMPLES.usageCode} language="tsx" />

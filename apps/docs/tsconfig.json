@@ -24,15 +24,15 @@
     ],
     "paths": {
       "@/*": ["./src/*"],
-      "@kura-kit/ui/cn": ["../../packages/ui/src/cn.ts"],
-      "@kura-kit/ui/badge": ["../../packages/ui/src/badge.tsx"],
-      "@kura-kit/ui/button": ["../../packages/ui/src/button.tsx"],
-      "@kura-kit/ui/checkbox": ["../../packages/ui/src/checkbox.tsx"],
-      "@kura-kit/ui/input": ["../../packages/ui/src/input.tsx"],
-      "@kura-kit/ui/label": ["../../packages/ui/src/label.tsx"],
-      "@kura-kit/ui/skeleton": ["../../packages/ui/src/skeleton.tsx"],
-      "@kura-kit/ui/spinner": ["../../packages/ui/src/spinner.tsx"],
-      "@kura-kit/ui/toast": ["../../packages/ui/src/toast/index.ts"]
+      "@kurakit/ui/cn": ["../../packages/ui/src/cn.ts"],
+      "@kurakit/ui/badge": ["../../packages/ui/src/badge.tsx"],
+      "@kurakit/ui/button": ["../../packages/ui/src/button.tsx"],
+      "@kurakit/ui/checkbox": ["../../packages/ui/src/checkbox.tsx"],
+      "@kurakit/ui/input": ["../../packages/ui/src/input.tsx"],
+      "@kurakit/ui/label": ["../../packages/ui/src/label.tsx"],
+      "@kurakit/ui/skeleton": ["../../packages/ui/src/skeleton.tsx"],
+      "@kurakit/ui/spinner": ["../../packages/ui/src/spinner.tsx"],
+      "@kurakit/ui/toast": ["../../packages/ui/src/toast/index.ts"]
     }
   },
   "include": [

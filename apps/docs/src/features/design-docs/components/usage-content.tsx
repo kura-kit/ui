@@ -1,12 +1,12 @@
 import { CodeBlock } from "@/features/design-docs/components/code-block";
 import { DocSection } from "@/features/design-docs/components/doc-section";
 import { DocText } from "@/features/design-docs/components/doc-text";
-import { Badge } from "@kura-kit/ui/badge";
+import { Badge } from "@kurakit/ui/badge";
 
 const STYLES_CSS_CODE = `@import "tailwindcss";
-@import "@kura-kit/ui/styles.css";`;
+@import "@kurakit/ui/styles.css";`;
 
-const LAYOUT_TOASTER_CODE = `import { Toaster } from "@kura-kit/ui/toast";
+const LAYOUT_TOASTER_CODE = `import { Toaster } from "@kurakit/ui/toast";
 import type { ReactNode } from "react";
 import "./globals.css";
 
@@ -21,7 +21,7 @@ export default function RootLayout({ children }: { children: ReactNode }) {
   );
 }`;
 
-const IMPORT_SNIPPET = `import { Button } from "@kura-kit/ui/button";`;
+const IMPORT_SNIPPET = `import { Button } from "@kurakit/ui/button";`;
 
 const COMPONENT_SNIPPET = `export function ActionToolbar() {
   return (
@@ -54,7 +54,7 @@ const RULES = [
   },
   {
     ok: true,
-    text: "Prefer composing domain components from `@kura-kit/ui` primitives; share link button styles via `buttonVariants()` or the `render` prop.",
+    text: "Prefer composing domain components from `@kurakit/ui` primitives; share link button styles via `buttonVariants()` or the `render` prop.",
   },
   {
     ok: true,
@@ -76,7 +76,7 @@ export function UsageContent() {
       <DocSection
         id="installation"
         title="Installation & Setup"
-        description="Follow these steps to integrate `@kura-kit/ui` into a React or Next.js project powered by Tailwind CSS v4."
+        description="Follow these steps to integrate `@kurakit/ui` into a React or Next.js project powered by Tailwind CSS v4."
       >
         <ol className="relative ml-3 flex flex-col gap-7 border-l border-border pl-6">
           <li className="flex flex-col gap-2.5">
@@ -89,7 +89,7 @@ export function UsageContent() {
               </span>
               <h3 className="text-sm font-semibold text-foreground">Install the package</h3>
             </div>
-            <CodeBlock code="pnpm add @kura-kit/ui" language="bash" />
+            <CodeBlock code="pnpm add @kurakit/ui" language="bash" />
           </li>
 
           <li className="flex flex-col gap-2.5">
@@ -103,7 +103,7 @@ export function UsageContent() {
               <h3 className="text-sm font-semibold text-foreground">Import global styles & semantic tokens</h3>
             </div>
             <p className="text-xs leading-relaxed text-muted-foreground">
-              <DocText text="Import `@kura-kit/ui/styles.css` at the top of your main stylesheet right after `tailwindcss` to register semantic colors, radii, and optical utilities." />
+              <DocText text="Import `@kurakit/ui/styles.css` at the top of your main stylesheet right after `tailwindcss` to register semantic colors, radii, and optical utilities." />
             </p>
             <CodeBlock
               title="src/app/globals.css"
@@ -138,7 +138,7 @@ export function UsageContent() {
         id="usage"
         title="On-Demand Imports"
         description="Every component is exported via an isolated subpath, supporting tree-shaking across both Server Components (RSC) and Client Components."
-        tag="@kura-kit/ui/*"
+        tag="@kurakit/ui/*"
       >
         <div className="flex flex-col gap-4">
           <CodeBlock code={IMPORT_SNIPPET} language="tsx" />
@@ -149,7 +149,7 @@ export function UsageContent() {
       <DocSection
         id="a11y"
         title="Accessibility & Graceful Degradation"
-        description="Fallback rules are built directly into `@kura-kit/ui/styles.css`, so application code never needs to duplicate these media queries."
+        description="Fallback rules are built directly into `@kurakit/ui/styles.css`, so application code never needs to duplicate these media queries."
       >
         <div className="surface-raised overflow-x-auto rounded-[var(--radius-card)]">
           <table className="w-full border-collapse text-left text-sm">

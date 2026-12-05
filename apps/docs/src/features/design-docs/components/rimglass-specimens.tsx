@@ -3,13 +3,13 @@
 import { useState } from "react";
 import { DocText } from "@/features/design-docs/components/doc-text";
 import { PreviewStage } from "@/features/design-docs/components/preview-stage";
-import { Badge } from "@kura-kit/ui/badge";
-import { Button } from "@kura-kit/ui/button";
-import { cn } from "@kura-kit/ui/cn";
+import { Badge } from "@kurakit/ui/badge";
+import { Button } from "@kurakit/ui/button";
+import { cn } from "@kurakit/ui/cn";
 
 const SEGMENTS = ["Overview", "Components", "Styles", "Guidelines"] as const;
 
-const ORTHOGONAL_CODE = `import { Button } from "@kura-kit/ui/button";
+const ORTHOGONAL_CODE = `import { Button } from "@kurakit/ui/button";
 
 export function RimGlassOrthogonalDemo() {
   return (
@@ -30,7 +30,7 @@ export function RimGlassOrthogonalDemo() {
   );
 }`;
 
-const SINGLE_GLASS_CODE = `import { Button } from "@kura-kit/ui/button";
+const SINGLE_GLASS_CODE = `import { Button } from "@kurakit/ui/button";
 
 export function SingleGlassPanel() {
   return (

@@ -6,7 +6,7 @@ import { InstallationTabs } from "@/features/design-docs/components/installation
 import { PreviewStage } from "@/features/design-docs/components/preview-stage";
 import { EMPTY_EXAMPLES } from "@/features/design-docs/data/empty-examples";
 import type { ComponentSourceFile } from "@/features/design-docs/utils/read-component-source";
-import { Button } from "@kura-kit/ui/button";
+import { Button } from "@kurakit/ui/button";
 import {
   Empty,
   EmptyContent,
@@ -14,8 +14,8 @@ import {
   EmptyHeader,
   EmptyMedia,
   EmptyTitle,
-} from "@kura-kit/ui/empty";
-import { Input } from "@kura-kit/ui/input";
+} from "@kurakit/ui/empty";
+import { Input } from "@kurakit/ui/input";
 
 const EMPTY_API_ROWS: readonly ApiRow[] = [
   {
@@ -92,7 +92,7 @@ export function EmptyDocsContent({
         <InstallationTabs dependencies="tailwind-merge" sources={sources} />
       </DocSection>
 
-      <DocSection id="usage" title="Usage" tag="@kura-kit/ui/empty">
+      <DocSection id="usage" title="Usage" tag="@kurakit/ui/empty">
         <div className="flex flex-col gap-4">
           <CodeBlock code={EMPTY_EXAMPLES.importCode} language="tsx" />
           <CodeBlock code={EMPTY_EXAMPLES.usageCode} language="tsx" />

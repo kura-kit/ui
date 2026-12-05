@@ -1,6 +1,6 @@
 import type { ReactNode } from "react";
 import { DocText } from "@/features/design-docs/components/doc-text";
-import { cn } from "@kura-kit/ui/cn";
+import { cn } from "@kurakit/ui/cn";
 
 export interface DocSectionProps {
   id: string;

@@ -1,5 +1,5 @@
 export const SKELETON_EXAMPLES = {
-  hero: `import { Skeleton } from "@kura-kit/ui/skeleton";
+  hero: `import { Skeleton } from "@kurakit/ui/skeleton";
 
 export function SkeletonDemo() {
   return (
@@ -12,9 +12,9 @@ export function SkeletonDemo() {
     </div>
   );
 }`,
-  importCode: `import { Skeleton } from "@kura-kit/ui/skeleton";`,
+  importCode: `import { Skeleton } from "@kurakit/ui/skeleton";`,
   usageCode: `<Skeleton className="h-4 w-48 rounded-full" />`,
-  posterCard: `import { Skeleton } from "@kura-kit/ui/skeleton";
+  posterCard: `import { Skeleton } from "@kurakit/ui/skeleton";
 
 export function SkeletonCard() {
   return (
@@ -25,7 +25,7 @@ export function SkeletonCard() {
     </div>
   );
 }`,
-  listRow: `import { Skeleton } from "@kura-kit/ui/skeleton";
+  listRow: `import { Skeleton } from "@kurakit/ui/skeleton";
 
 export function SkeletonList() {
   return (
@@ -42,7 +42,7 @@ export function SkeletonList() {
     </div>
   );
 }`,
-  textBlock: `import { Skeleton } from "@kura-kit/ui/skeleton";
+  textBlock: `import { Skeleton } from "@kurakit/ui/skeleton";
 
 export function SkeletonText() {
   return (

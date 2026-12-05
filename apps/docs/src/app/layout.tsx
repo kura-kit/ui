@@ -1,5 +1,5 @@
 import "@fontsource-variable/inter/opsz.css";
-import { Toaster } from "@kura-kit/ui/toast";
+import { Toaster } from "@kurakit/ui/toast";
 import type { Metadata, Viewport } from "next";
 import type { ReactNode } from "react";
 import { DesignDocsShell } from "@/features/design-docs/components/design-docs-shell";

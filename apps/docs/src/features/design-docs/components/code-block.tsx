@@ -1,8 +1,8 @@
 "use client";
 
-import { Button } from "@kura-kit/ui/button";
-import { cn } from "@kura-kit/ui/cn";
-import { toast } from "@kura-kit/ui/toast";
+import { Button } from "@kurakit/ui/button";
+import { cn } from "@kurakit/ui/cn";
+import { toast } from "@kurakit/ui/toast";
 import { Highlight, type PrismTheme } from "prism-react-renderer";
 import { useState } from "react";
 

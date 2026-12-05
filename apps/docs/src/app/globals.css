@@ -1,6 +1,6 @@
 @import "tailwindcss";
 @plugin "@iconify/tailwind4";
-@import "@kura-kit/ui/styles.css";
+@import "@kurakit/ui/styles.css";
 @source "../../../../packages/ui/src";
 
 @theme {

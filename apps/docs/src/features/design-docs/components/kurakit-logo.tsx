@@ -1,6 +1,6 @@
 "use client";
 
-import { cn } from "@kura-kit/ui/cn";
+import { cn } from "@kurakit/ui/cn";
 import { useId } from "react";
 
 export interface KuraKitMarkProps {

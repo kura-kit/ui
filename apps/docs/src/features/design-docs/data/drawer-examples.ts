@@ -2,7 +2,7 @@ export const DRAWER_EXAMPLES = {
   hero: `"use client";
 
 import { useState } from "react";
-import { Button } from "@kura-kit/ui/button";
+import { Button } from "@kurakit/ui/button";
 import {
   Drawer,
   DrawerClose,
@@ -12,7 +12,7 @@ import {
   DrawerHeader,
   DrawerTitle,
   DrawerTrigger,
-} from "@kura-kit/ui/drawer";
+} from "@kurakit/ui/drawer";
 
 export function DrawerDemo() {
   const [goal, setGoal] = useState(350);
@@ -72,7 +72,7 @@ export function DrawerDemo() {
   DrawerHeader,
   DrawerTitle,
   DrawerTrigger,
-} from "@kura-kit/ui/drawer";`,
+} from "@kurakit/ui/drawer";`,
   usageCode: `<Drawer>
   <DrawerTrigger render={<Button variant="outline" />}>Open</DrawerTrigger>
   <DrawerContent>

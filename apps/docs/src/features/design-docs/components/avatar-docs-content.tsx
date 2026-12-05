@@ -12,7 +12,7 @@ import {
   AvatarGroup,
   AvatarGroupCount,
   AvatarImage,
-} from "@kura-kit/ui/avatar";
+} from "@kurakit/ui/avatar";
 
 function createDemoAvatarUri(bg: string, fg: string): string {
   const svg = `<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 80 80"><rect width="80" height="80" fill="${bg}"/><circle cx="40" cy="31" r="13" fill="${fg}" opacity="0.92"/><path d="M11 80 A29 29 0 0 1 69 80 Z" fill="${fg}" opacity="0.92"/></svg>`;
@@ -105,7 +105,7 @@ export function AvatarDocsContent({
         />
       </DocSection>
 
-      <DocSection id="usage" title="Usage" tag="@kura-kit/ui/avatar">
+      <DocSection id="usage" title="Usage" tag="@kurakit/ui/avatar">
         <div className="flex flex-col gap-4">
           <CodeBlock code={AVATAR_EXAMPLES.importCode} language="tsx" />
           <CodeBlock code={AVATAR_EXAMPLES.usageCode} language="tsx" />

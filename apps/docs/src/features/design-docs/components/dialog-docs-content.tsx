@@ -11,7 +11,7 @@ import {
 } from "@/features/design-docs/data/dialog-api";
 import { DIALOG_EXAMPLES } from "@/features/design-docs/data/dialog-examples";
 import type { ComponentSourceFile } from "@/features/design-docs/utils/read-component-source";
-import { Button } from "@kura-kit/ui/button";
+import { Button } from "@kurakit/ui/button";
 import {
   Dialog,
   DialogClose,
@@ -21,9 +21,9 @@ import {
   DialogHeader,
   DialogTitle,
   DialogTrigger,
-} from "@kura-kit/ui/dialog";
-import { Field, FieldGroup, FieldLabel } from "@kura-kit/ui/field";
-import { Input } from "@kura-kit/ui/input";
+} from "@kurakit/ui/dialog";
+import { Field, FieldGroup, FieldLabel } from "@kurakit/ui/field";
+import { Input } from "@kurakit/ui/input";
 
 export function DialogDocsContent({
   sources,
@@ -73,7 +73,7 @@ export function DialogDocsContent({
         />
       </DocSection>
 
-      <DocSection id="usage" title="Usage" tag="@kura-kit/ui/dialog">
+      <DocSection id="usage" title="Usage" tag="@kurakit/ui/dialog">
         <div className="flex flex-col gap-4">
           <CodeBlock code={DIALOG_EXAMPLES.importCode} language="tsx" />
           <CodeBlock code={DIALOG_EXAMPLES.usageCode} language="tsx" />

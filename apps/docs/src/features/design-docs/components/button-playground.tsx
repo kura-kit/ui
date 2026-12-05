@@ -6,9 +6,9 @@ import {
   Button,
   type ButtonSize,
   type ButtonVariant,
-} from "@kura-kit/ui/button";
-import { Checkbox } from "@kura-kit/ui/checkbox";
-import { Label } from "@kura-kit/ui/label";
+} from "@kurakit/ui/button";
+import { Checkbox } from "@kurakit/ui/checkbox";
+import { Label } from "@kurakit/ui/label";
 
 type IconPosition = "none" | "inline-start" | "inline-end";
 

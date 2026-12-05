@@ -7,7 +7,7 @@ import { PreviewStage } from "@/features/design-docs/components/preview-stage";
 import { BADGE_API_ROWS } from "@/features/design-docs/data/badge-api";
 import { BADGE_EXAMPLES } from "@/features/design-docs/data/badge-examples";
 import type { ComponentSourceFile } from "@/features/design-docs/utils/read-component-source";
-import { Badge } from "@kura-kit/ui/badge";
+import { Badge } from "@kurakit/ui/badge";
 
 export function BadgeDocsContent({
   sources,
@@ -29,7 +29,7 @@ export function BadgeDocsContent({
         <InstallationTabs sources={sources} />
       </DocSection>
 
-      <DocSection id="usage" title="Usage" tag="@kura-kit/ui/badge">
+      <DocSection id="usage" title="Usage" tag="@kurakit/ui/badge">
         <div className="flex flex-col gap-4">
           <CodeBlock code={BADGE_EXAMPLES.importCode} language="tsx" />
           <CodeBlock code={BADGE_EXAMPLES.usageCode} language="tsx" />

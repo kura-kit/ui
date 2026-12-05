@@ -8,7 +8,7 @@ import {
   ComboboxInput,
   ComboboxItem,
   ComboboxList,
-} from "@kura-kit/ui/combobox";
+} from "@kurakit/ui/combobox";
 
 const FRAMEWORKS = [
   "Next.js",
@@ -45,7 +45,7 @@ export function ComboboxDemo() {
   ComboboxInput,
   ComboboxItem,
   ComboboxList,
-} from "@kura-kit/ui/combobox";`,
+} from "@kurakit/ui/combobox";`,
   usageCode: `<Combobox items={items}>
   <ComboboxInput placeholder="Search options..." />
   <ComboboxContent>
@@ -71,7 +71,7 @@ import {
   ComboboxItem,
   ComboboxList,
   ComboboxValue,
-} from "@kura-kit/ui/combobox";
+} from "@kurakit/ui/combobox";
 
 const LANGUAGES = [
   "TypeScript",

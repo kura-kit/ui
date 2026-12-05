@@ -7,8 +7,8 @@ import { InstallationTabs } from "@/features/design-docs/components/installation
 import { PreviewStage } from "@/features/design-docs/components/preview-stage";
 import { PROGRESS_EXAMPLES } from "@/features/design-docs/data/progress-examples";
 import type { ComponentSourceFile } from "@/features/design-docs/utils/read-component-source";
-import { Button } from "@kura-kit/ui/button";
-import { Progress, ProgressLabel, ProgressValue } from "@kura-kit/ui/progress";
+import { Button } from "@kurakit/ui/button";
+import { Progress, ProgressLabel, ProgressValue } from "@kurakit/ui/progress";
 import { useState } from "react";
 
 const PROGRESS_API_ROWS: readonly ApiRow[] = [
@@ -96,7 +96,7 @@ export function ProgressDocsContent({
         <InstallationTabs sources={sources} />
       </DocSection>
 
-      <DocSection id="usage" title="Usage" tag="@kura-kit/ui/progress">
+      <DocSection id="usage" title="Usage" tag="@kurakit/ui/progress">
         <div className="flex flex-col gap-4">
           <CodeBlock code={PROGRESS_EXAMPLES.importCode} language="tsx" />
           <CodeBlock code={PROGRESS_EXAMPLES.usageCode} language="tsx" />

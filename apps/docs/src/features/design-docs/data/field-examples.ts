@@ -1,6 +1,6 @@
 export const FIELD_EXAMPLES = {
-  hero: `import { Button } from "@kura-kit/ui/button";
-import { Checkbox } from "@kura-kit/ui/checkbox";
+  hero: `import { Button } from "@kurakit/ui/button";
+import { Checkbox } from "@kurakit/ui/checkbox";
 import {
   Field,
   FieldDescription,
@@ -9,8 +9,8 @@ import {
   FieldLegend,
   FieldSeparator,
   FieldSet,
-} from "@kura-kit/ui/field";
-import { Input } from "@kura-kit/ui/input";
+} from "@kurakit/ui/field";
+import { Input } from "@kurakit/ui/input";
 
 export function FieldDemo() {
   return (
@@ -73,7 +73,7 @@ export function FieldDemo() {
   FieldSeparator,
   FieldSet,
   FieldTitle,
-} from "@kura-kit/ui/field";`,
+} from "@kurakit/ui/field";`,
   usageCode: `<FieldSet>
   <FieldLegend>Profile</FieldLegend>
   <FieldDescription>Update your public display details.</FieldDescription>

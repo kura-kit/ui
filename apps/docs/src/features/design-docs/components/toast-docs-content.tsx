@@ -11,8 +11,8 @@ import {
 } from "@/features/design-docs/data/toast-api";
 import { TOAST_EXAMPLES } from "@/features/design-docs/data/toast-examples";
 import type { ComponentSourceFile } from "@/features/design-docs/utils/read-component-source";
-import { Button } from "@kura-kit/ui/button";
-import { ToastCard, toast } from "@kura-kit/ui/toast";
+import { Button } from "@kurakit/ui/button";
+import { ToastCard, toast } from "@kurakit/ui/toast";
 
 const DEMO_PROMISE_ID = "demo-promise-toast";
 let demoPromiseTimer: number | undefined;
@@ -77,7 +77,7 @@ export function ToastDocsContent({
         <InstallationTabs dependencies="tailwind-merge" sources={sources} />
       </DocSection>
 
-      <DocSection id="usage" title="Usage" tag="@kura-kit/ui/toast">
+      <DocSection id="usage" title="Usage" tag="@kurakit/ui/toast">
         <div className="flex flex-col gap-4">
           <CodeBlock code={TOAST_EXAMPLES.importCode} language="tsx" />
           <CodeBlock code={TOAST_EXAMPLES.usageCode} language="tsx" />

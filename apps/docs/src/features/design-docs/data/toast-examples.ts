@@ -1,6 +1,6 @@
 export const TOAST_EXAMPLES = {
-  hero: `import { Button } from "@kura-kit/ui/button";
-import { toast } from "@kura-kit/ui/toast";
+  hero: `import { Button } from "@kurakit/ui/button";
+import { toast } from "@kurakit/ui/toast";
 
 export function ToastDemo() {
   return (
@@ -16,13 +16,13 @@ export function ToastDemo() {
     </Button>
   );
 }`,
-  importCode: `import { Toaster, toast } from "@kura-kit/ui/toast";`,
+  importCode: `import { Toaster, toast } from "@kurakit/ui/toast";`,
   usageCode: `// 1. Mount <Toaster /> once in your root layout
 <Toaster />
 
 // 2. Trigger a toast from any event handler
 toast.success("Changes saved");`,
-  specimens: `import { ToastCard } from "@kura-kit/ui/toast";
+  specimens: `import { ToastCard } from "@kurakit/ui/toast";
 
 export function ToastSpecimens() {
   return (
@@ -40,8 +40,8 @@ export function ToastSpecimens() {
     </div>
   );
 }`,
-  variants: `import { Button } from "@kura-kit/ui/button";
-import { toast } from "@kura-kit/ui/toast";
+  variants: `import { Button } from "@kurakit/ui/button";
+import { toast } from "@kurakit/ui/toast";
 
 export function ToastTypes() {
   return (
@@ -64,8 +64,8 @@ export function ToastTypes() {
     </div>
   );
 }`,
-  action: `import { Button } from "@kura-kit/ui/button";
-import { toast } from "@kura-kit/ui/toast";
+  action: `import { Button } from "@kurakit/ui/button";
+import { toast } from "@kurakit/ui/toast";
 
 export function ToastWithAction() {
   return (
@@ -85,8 +85,8 @@ export function ToastWithAction() {
     </Button>
   );
 }`,
-  promise: `import { Button } from "@kura-kit/ui/button";
-import { toast } from "@kura-kit/ui/toast";
+  promise: `import { Button } from "@kurakit/ui/button";
+import { toast } from "@kurakit/ui/toast";
 
 export function ToastPromise() {
   return (

@@ -1,6 +1,6 @@
 export const CHECKBOX_EXAMPLES = {
-  hero: `import { Checkbox } from "@kura-kit/ui/checkbox";
-import { Label } from "@kura-kit/ui/label";
+  hero: `import { Checkbox } from "@kurakit/ui/checkbox";
+import { Label } from "@kurakit/ui/label";
 
 export function CheckboxDemo() {
   return (
@@ -12,10 +12,10 @@ export function CheckboxDemo() {
     </div>
   );
 }`,
-  importCode: `import { Checkbox } from "@kura-kit/ui/checkbox";`,
+  importCode: `import { Checkbox } from "@kurakit/ui/checkbox";`,
   usageCode: `<Checkbox defaultChecked onCheckedChange={(checked) => {}} />`,
-  sizes: `import { Checkbox } from "@kura-kit/ui/checkbox";
-import { Label } from "@kura-kit/ui/label";
+  sizes: `import { Checkbox } from "@kurakit/ui/checkbox";
+import { Label } from "@kurakit/ui/label";
 
 export function CheckboxSizes() {
   return (
@@ -35,8 +35,8 @@ export function CheckboxSizes() {
     </div>
   );
 }`,
-  indeterminate: `import { Checkbox } from "@kura-kit/ui/checkbox";
-import { Label } from "@kura-kit/ui/label";
+  indeterminate: `import { Checkbox } from "@kurakit/ui/checkbox";
+import { Label } from "@kurakit/ui/label";
 import { useState } from "react";
 
 const ITEMS = ["Email notifications", "Desktop alerts", "Weekly digest"] as const;
@@ -72,8 +72,8 @@ export function CheckboxIndeterminate() {
     </div>
   );
 }`,
-  states: `import { Checkbox } from "@kura-kit/ui/checkbox";
-import { Label } from "@kura-kit/ui/label";
+  states: `import { Checkbox } from "@kurakit/ui/checkbox";
+import { Label } from "@kurakit/ui/label";
 
 export function CheckboxStates() {
   return (

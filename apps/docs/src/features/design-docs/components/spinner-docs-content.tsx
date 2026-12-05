@@ -6,12 +6,12 @@ import { DocSection } from "@/features/design-docs/components/doc-section";
 import { InstallationTabs } from "@/features/design-docs/components/installation-tabs";
 import { PreviewStage } from "@/features/design-docs/components/preview-stage";
 import type { ComponentSourceFile } from "@/features/design-docs/utils/read-component-source";
-import { Badge } from "@kura-kit/ui/badge";
-import { Button } from "@kura-kit/ui/button";
-import { Spinner } from "@kura-kit/ui/spinner";
+import { Badge } from "@kurakit/ui/badge";
+import { Button } from "@kurakit/ui/button";
+import { Spinner } from "@kurakit/ui/spinner";
 
 const SPINNER_EXAMPLES = {
-  hero: `import { Spinner } from "@kura-kit/ui/spinner";
+  hero: `import { Spinner } from "@kurakit/ui/spinner";
 
 export function SpinnerDemo() {
   return (
@@ -21,9 +21,9 @@ export function SpinnerDemo() {
     </div>
   );
 }`,
-  importCode: `import { Spinner } from "@kura-kit/ui/spinner";`,
+  importCode: `import { Spinner } from "@kurakit/ui/spinner";`,
   usageCode: `<Spinner label="Loading content" />`,
-  sizes: `import { Spinner } from "@kura-kit/ui/spinner";
+  sizes: `import { Spinner } from "@kurakit/ui/spinner";
 
 export function SpinnerSizes() {
   return (
@@ -35,7 +35,7 @@ export function SpinnerSizes() {
     </div>
   );
 }`,
-  colors: `import { Spinner } from "@kura-kit/ui/spinner";
+  colors: `import { Spinner } from "@kurakit/ui/spinner";
 
 export function SpinnerColors() {
   return (
@@ -49,9 +49,9 @@ export function SpinnerColors() {
     </div>
   );
 }`,
-  composition: `import { Badge } from "@kura-kit/ui/badge";
-import { Button } from "@kura-kit/ui/button";
-import { Spinner } from "@kura-kit/ui/spinner";
+  composition: `import { Badge } from "@kurakit/ui/badge";
+import { Button } from "@kurakit/ui/button";
+import { Spinner } from "@kurakit/ui/spinner";
 
 export function SpinnerComposition() {
   return (
@@ -109,7 +109,7 @@ export function SpinnerDocsContent({
         <InstallationTabs dependencies="tailwind-merge" sources={sources} />
       </DocSection>
 
-      <DocSection id="usage" title="Usage" tag="@kura-kit/ui/spinner">
+      <DocSection id="usage" title="Usage" tag="@kurakit/ui/spinner">
         <div className="flex flex-col gap-4">
           <CodeBlock code={SPINNER_EXAMPLES.importCode} language="tsx" />
           <CodeBlock code={SPINNER_EXAMPLES.usageCode} language="tsx" />

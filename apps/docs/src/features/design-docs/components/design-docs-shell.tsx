@@ -1,7 +1,7 @@
 "use client";
 
-import { Badge } from "@kura-kit/ui/badge";
-import { cn } from "@kura-kit/ui/cn";
+import { Badge } from "@kurakit/ui/badge";
+import { cn } from "@kurakit/ui/cn";
 import Link from "next/link";
 import { usePathname } from "next/navigation";
 import { useSyncExternalStore, type ReactNode } from "react";
