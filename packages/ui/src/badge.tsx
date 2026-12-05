@@ -1,5 +1,3 @@
-"use client";
-
 import type { useRender } from "@base-ui/react/use-render";
 import type { ComponentPropsWithRef } from "react";
 import { cn } from "./cn";

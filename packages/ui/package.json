@@ -12,6 +12,7 @@
   "homepage": "https://github.com/kura-kit/ui#readme",
   "files": [
     "dist",
+    "!dist/metafile-*.json",
     "src/styles.css",
     "README.md"
   ],

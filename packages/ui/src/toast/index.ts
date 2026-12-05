@@ -1,5 +1,3 @@
-"use client";
-
 export {
   ToastCard,
   type ToastAction,

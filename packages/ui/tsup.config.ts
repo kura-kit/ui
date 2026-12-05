@@ -1,4 +1,50 @@
+import { readFileSync } from "node:fs";
+import { resolve } from "node:path";
 import { defineConfig } from "tsup";
+
+const CLIENT_DIRECTIVE = '"use client";';
+
+const isClientSource = (input: string) => {
+  try {
+    return readFileSync(input, "utf8").trimStart().startsWith(CLIENT_DIRECTIVE);
+  } catch {
+    return false;
+  }
+};
+
+type BuildResult = {
+  metafile?: { outputs: Record<string, { inputs: Record<string, unknown> }> };
+  outputFiles?: { path: string; text: string; contents: Uint8Array }[];
+};
+
+// esbuild drops "use client" from bundled output, so re-add it to every file that
+// contains client code. Entries that only import such a file stay server-safe.
+const preserveClientDirectives = {
+  name: "preserve-client-directives",
+  setup(build: { onEnd: (cb: (result: BuildResult) => void) => void }) {
+    build.onEnd((result) => {
+      const outputs = result.metafile?.outputs;
+      if (!outputs || !result.outputFiles) return;
+
+      const clientOutputs = new Set(
+        Object.entries(outputs)
+          .filter(
+            ([file, output]) =>
+              file.endsWith(".js") && Object.keys(output.inputs).some(isClientSource),
+          )
+          .map(([file]) => resolve(file)),
+      );
+
+      for (const file of result.outputFiles) {
+        if (!clientOutputs.has(file.path)) continue;
+        const code = file.text;
+        if (!code.startsWith(CLIENT_DIRECTIVE)) {
+          file.contents = new TextEncoder().encode(`${CLIENT_DIRECTIVE}${code}`);
+        }
+      }
+    });
+  },
+};
 
 export default defineConfig({
   entry: {
@@ -29,7 +75,9 @@ export default defineConfig({
   format: ["esm"],
   target: "es2022",
   dts: true,
-  splitting: false,
+  splitting: true,
   sourcemap: true,
   clean: true,
+  metafile: true,
+  esbuildPlugins: [preserveClientDirectives],
 });
