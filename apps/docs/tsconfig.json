@@ -1,0 +1,47 @@
+{
+  "compilerOptions": {
+    "target": "ES2022",
+    "lib": ["dom", "dom.iterable", "esnext"],
+    "allowJs": true,
+    "skipLibCheck": true,
+    "strict": true,
+    "noUncheckedIndexedAccess": true,
+    "stableTypeOrdering": true,
+    "noEmit": true,
+    "esModuleInterop": true,
+    "module": "esnext",
+    "moduleResolution": "bundler",
+    "resolveJsonModule": true,
+    "allowArbitraryExtensions": true,
+    "isolatedModules": true,
+    "jsx": "react-jsx",
+    "incremental": true,
+    "types": ["node"],
+    "plugins": [
+      {
+        "name": "next"
+      }
+    ],
+    "paths": {
+      "@/*": ["./src/*"],
+      "@kura-kit/ui/cn": ["../../packages/ui/src/cn.ts"],
+      "@kura-kit/ui/badge": ["../../packages/ui/src/badge.tsx"],
+      "@kura-kit/ui/button": ["../../packages/ui/src/button.tsx"],
+      "@kura-kit/ui/checkbox": ["../../packages/ui/src/checkbox.tsx"],
+      "@kura-kit/ui/input": ["../../packages/ui/src/input.tsx"],
+      "@kura-kit/ui/label": ["../../packages/ui/src/label.tsx"],
+      "@kura-kit/ui/skeleton": ["../../packages/ui/src/skeleton.tsx"],
+      "@kura-kit/ui/spinner": ["../../packages/ui/src/spinner.tsx"],
+      "@kura-kit/ui/toast": ["../../packages/ui/src/toast/index.ts"]
+    }
+  },
+  "include": [
+    "next-env.d.ts",
+    "**/*.ts",
+    "**/*.tsx",
+    ".next/types/**/*.ts",
+    ".next/dev/types/**/*.ts",
+    "**/*.mts"
+  ],
+  "exclude": ["node_modules"]
+}

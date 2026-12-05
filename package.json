@@ -1,0 +1,9 @@
+{
+  "name": "kura-kit-ui-monorepo",
+  "private": true,
+  "scripts": {
+    "dev:docs": "pnpm --filter @kura-kit/docs dev",
+    "build:docs": "pnpm --filter @kura-kit/docs build",
+    "typecheck:docs": "pnpm --filter @kura-kit/docs typecheck"
+  }
+}

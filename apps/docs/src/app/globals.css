@@ -1,0 +1,44 @@
+@import "tailwindcss";
+@plugin "@iconify/tailwind4";
+@import "@kura-kit/ui/styles.css";
+@source "../../../../packages/ui/src";
+
+@theme {
+  --container-7xl: 1440px;
+  --font-sans:
+    "Inter Variable", "PingFang SC", "Hiragino Sans GB", "HarmonyOS Sans SC", "MiSans",
+    "Microsoft YaHei", ui-sans-serif, system-ui, sans-serif;
+  --font-mono:
+    ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, "Liberation Mono", monospace;
+}
+
+:root {
+  /* GitHub Light / Dark Default syntax highlighting variables */
+  --code-comment: light-dark(#6e7781, #8b949e);
+  --code-punctuation: light-dark(#57606a, #8b949e);
+  --code-keyword: light-dark(#cf222e, #ff7b72);
+  --code-tag: light-dark(#116329, #7ee787);
+  --code-attr: light-dark(#0550ae, #79c0ff);
+  --code-string: light-dark(#0a3069, #a5d6ff);
+  --code-number: light-dark(#0550ae, #79c0ff);
+  --code-function: light-dark(#8250df, #d2a8ff);
+  --code-operator: light-dark(#cf222e, #ff7b72);
+}
+
+@layer base {
+  body {
+    background-color: var(--background);
+    background-image:
+      radial-gradient(60% 45% at 18% 0%, var(--canvas-glow-1), transparent 70%),
+      radial-gradient(50% 45% at 85% 12%, var(--canvas-glow-2), transparent 68%);
+    background-attachment: fixed;
+    color: var(--foreground);
+    font-family: var(--font-sans);
+    font-optical-sizing: auto;
+  }
+
+  :focus-visible {
+    outline: 2px solid var(--accent-text);
+    outline-offset: 2px;
+  }
+}
