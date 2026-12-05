@@ -13,7 +13,7 @@ export const DESIGN_NAV_GROUPS: readonly DesignNavGroup[] = [
   {
     label: "Sections",
     items: [
-      { title: "Introduction", href: "/" },
+      { title: "Introduction", href: "/introduction" },
       { title: "Usage", href: "/usage" },
       { title: "Colors", href: "/colors" },
       { title: "Components", href: "/components" },

@@ -149,17 +149,23 @@ function ThemeControls() {
 export function DesignDocsShell({ children }: { children: ReactNode }) {
   const pathname = usePathname();
 
+  if (pathname === "/") {
+    return <div className="min-h-screen bg-background text-foreground">{children}</div>;
+  }
+
   return (
     <div className="min-h-screen bg-background text-foreground">
       <div className="mx-auto flex w-full max-w-7xl items-start">
         <aside className="rimglass rimglass-rim sticky top-5 my-5 ml-4 hidden h-[calc(100vh-2.5rem)] w-58 shrink-0 flex-col gap-5 rounded-[var(--radius-panel)] px-3.5 py-5 md:flex lg:ml-6">
           <div className="flex items-center justify-between gap-2 px-1">
-            <Link
-              href="/"
+            <a
+              href="https://github.com/kura-kit/ui"
+              target="_blank"
+              rel="noopener noreferrer"
               className="inline-flex items-center gap-2 rounded-md focus-visible:outline-2"
             >
               <KuraKitLogo />
-            </Link>
+            </a>
             <div className="inline-flex items-center gap-1">
               <Badge variant="info" className="rounded-md px-1.5! py-0.5 text-[11px]">
                 Beta

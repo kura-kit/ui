@@ -6,7 +6,7 @@ import {
   SingleGlassCompareDemo,
 } from "@/features/design-docs/components/rimglass-specimens";
 
-const PRINCIPLES = [
+export const PRINCIPLES = [
   {
     title: "Headless Accessibility Foundation",
     body: "Interactive components are built on `@base-ui/react`, with built-in keyboard navigation, focus management, hidden form input synchronization, and `render` polymorphic composition.",
